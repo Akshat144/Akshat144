@@ -89,7 +89,7 @@ status:    shipping AI agents
 
 `Python` `LangChain` `Vector Databases` `LLMs` `Streamlit`
 
-🔗 [Live App]((https://telecom-support-rag-assistant.aakshat4444.workers.dev/))
+🔗 [Live App](https://telecom-support-rag-assistant.aakshat4444.workers.dev/)
 
 </td>
 <td width="50%" valign="top">
