@@ -89,7 +89,7 @@ status:    shipping AI agents
 
 `Python` `LangChain` `Vector Databases` `LLMs` `Streamlit`
 
-🔗 [Live App]([https://telecom-support-rag-assistant-jshmssimurx7uv77s3ct3p.streamlit.app/](https://telecom-support-rag-assistant.aakshat4444.workers.dev/))
+🔗 [Live App]((https://telecom-support-rag-assistant.aakshat4444.workers.dev/))
 
 </td>
 <td width="50%" valign="top">
@@ -99,7 +99,7 @@ status:    shipping AI agents
 
 `Python` `Streamlit` `Gemini API` `Multi-Agent Systems`
 
-🔗 [Live App]([https://ai-projects-c6nshazm99p5xquumf8mks.streamlit.app/](https://edu-agent.aakshat4444.workers.dev/))
+🔗 [Live App](https://edu-agent.aakshat4444.workers.dev/)
 
 </td>
 </tr>
